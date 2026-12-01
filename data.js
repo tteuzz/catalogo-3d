@@ -330,6 +330,40 @@ window.CATALOGO = {
     "image":  "img/natal-jesus-trico.jpg"
                      },
                      {
+                         "adTitle": "Jesus Em Pé Efeito Tricô Impresso 3d Enfeite Religioso Natal",
+                         "catalogId": "natal",
+                         "colorText": "marrom, pele, branco e preto",
+                         "colors": [
+                             "#AD7350",
+                             "#F7D7A6",
+                             "#FFFFFF",
+                             "#000000"
+                         ],
+                         "createdAt": 1796126400000,
+                         "description": "Jesus em pé com textura de tricô: cabelo e barba marrons, túnica branca, sandálias e rostinho fofo. Impresso em 3D em peças coloridas montadas à mão. Combina com o Jesus sentadinho, o Papai Noel, a rena e o boneco de neve da coleção em tricô, e também com presépios.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 7 cm de altura\n- Cores: marrom, pele, branco e preto (cores reais do filamento)\n- Peças coladas, firmes e leves\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peças pequenas, não indicado para menores de 3 anos.",
+                         "designer": "shredderrich",
+                         "dims": null,
+                         "example": false,
+                         "extras": 0,
+                         "grams": 39,
+                         "kind": "exact",
+                         "laborMin": 15,
+                         "margin": "",
+                         "material": "PLA",
+                         "minutes": 191,
+                         "name": "Jesus efeito tricô em pé",
+                         "pack": 1,
+                         "pieces": 1,
+                         "id": "natal-jesus-trico-em-pe",
+                         "gallery": [
+                             "img/natal-jesus-trico-em-pe-g1.jpg",
+                             "img/natal-jesus-trico-em-pe-g2.jpg",
+                             "img/natal-jesus-trico-em-pe-g3.jpg"
+                         ],
+                         "image": "img/natal-jesus-trico-em-pe.jpg",
+                         "source": "https://makerworld.com/pt/models/2684512#profileId-3680050"
+                     },
+                     {
                          "adTitle":  "Kit Decoração De Natal Impresso 3d Papai Noel Rena Árvore",
                          "catalogId":  "natal",
                          "colorText":  "vermelho, branco, verde, caramelo, marrom e preto",
