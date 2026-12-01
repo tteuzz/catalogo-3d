@@ -364,6 +364,45 @@ window.CATALOGO = {
                          "source": "https://makerworld.com/pt/models/2684512#profileId-3680050"
                      },
                      {
+                         "adTitle": "Mini Jesus Sentado Impresso 3d Enfeite Monitor Prateleira",
+                         "catalogId": "natal",
+                         "colorText": "branco, marrom, pele e preto",
+                         "colors": [
+                             "#FFFFFF",
+                             "#6F5034",
+                             "#FFCC99",
+                             "#000000"
+                         ],
+                         "createdAt": 1794333500001,
+                         "description": "Mini Jesus sentado, feito para ficar na borda do monitor, da prateleira ou do nicho. Um enfeite delicado que vira conversa no escritório e é ótimo para lembrancinha.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: branco, marrom, pele e preto (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
+                         "designer": "shredderrich",
+                         "dims": [
+                             16.7,
+                             17.1,
+                             37
+                         ],
+                         "example": false,
+                         "extras": 0,
+                         "grams": 8.63,
+                         "kind": "exact",
+                         "laborMin": 5,
+                         "margin": "",
+                         "material": "PLA",
+                         "minutes": 57.2,
+                         "name": "Mini Jesus sentado (monitor ou prateleira)",
+                         "pack": 1,
+                         "pieces": 1,
+                         "id": "natal-mini-jesus-sentado",
+                         "gallery": [
+                             "img/natal-mini-jesus-sentado-g1.jpg",
+                             "img/natal-mini-jesus-sentado-g2.jpg",
+                             "img/natal-mini-jesus-sentado-g3.jpg",
+                             "img/natal-mini-jesus-sentado-g4.jpg"
+                         ],
+                         "image": "img/natal-mini-jesus-sentado.webp",
+                         "source": "https://makerworld.com/pt/models/2655564#profileId-3290637"
+                     },
+                     {
                          "adTitle":  "Kit Decoração De Natal Impresso 3d Papai Noel Rena Árvore",
                          "catalogId":  "natal",
                          "colorText":  "vermelho, branco, verde, caramelo, marrom e preto",
