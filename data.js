@@ -1673,39 +1673,6 @@ window.CATALOGO = {
     "image":  "img/natal-gnomo-boneco-rena.jpg"
 },
 {
-    "adTitle": "Mini Carlo Acutis Sentado Impresso 3d Enfeite Monitor Prateleira",
-    "designer": "",
-    "example": false,
-    "extras": 0,
-    "grams": 8.63,
-    "kind": "exact",
-    "laborMin": 5,
-    "margin": "",
-    "minutes": 57.2,
-    "pack": 1,
-    "pieces": 1,
-    "source": "https://makerworld.com/pt/models/3369175",
-    "id": "mini-carlo-acutis",
-    "catalogId": "minis",
-    "name": "Mini Carlo Acutis sentado (monitor ou prateleira)",
-    "description": "Mini Carlo Acutis sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. Uma lembrança do primeiro santo millennial, o padroeiro da internet. Ótimo presente para catequistas, jovens e grupos de oração.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
-    "material": "PLA",
-    "colors": [],
-    "colorText": "colorido, como nas fotos",
-    "dims": [
-        16.7,
-        17.1,
-        37
-    ],
-    "gallery": [
-        "img/mini-carlo-acutis-g1.jpg",
-        "img/mini-carlo-acutis-g2.jpg",
-        "img/mini-carlo-acutis-g3.jpg"
-    ],
-    "image": "img/mini-carlo-acutis.jpg",
-    "createdAt": 1796162400000
-},
-{
     "adTitle": "Mini Frei Gilson Sentado Impresso 3d Enfeite Monitor Prateleira",
     "designer": "",
     "example": false,
@@ -1769,38 +1736,6 @@ window.CATALOGO = {
     ],
     "image": "img/mini-moises.jpg",
     "createdAt": 1796162400002
-},
-{
-    "adTitle": "Mini Nossa Senhora Aparecida Sentada Impresso 3d Enfeite Monitor Prateleira",
-    "designer": "",
-    "example": false,
-    "extras": 0,
-    "grams": 8.63,
-    "kind": "exact",
-    "laborMin": 5,
-    "margin": "",
-    "minutes": 57.2,
-    "pack": 1,
-    "pieces": 1,
-    "source": "https://makerworld.com/pt/models/3288408",
-    "id": "mini-nossa-senhora-aparecida",
-    "catalogId": "minis",
-    "name": "Mini Nossa Senhora Aparecida sentada (monitor ou prateleira)",
-    "description": "Mini Nossa Senhora Aparecida sentadinha, feita para ficar na borda do monitor, da prateleira ou do nicho. Nossa Senhora Aparecida com o manto azul e a coroa. Uma proteção delicada para a mesa de trabalho, a estante ou o oratório.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
-    "material": "PLA",
-    "colors": [],
-    "colorText": "colorido, como nas fotos",
-    "dims": [
-        16.7,
-        17.1,
-        37
-    ],
-    "gallery": [
-        "img/mini-nossa-senhora-aparecida-g1.jpg",
-        "img/mini-nossa-senhora-aparecida-g2.jpg"
-    ],
-    "image": "img/mini-nossa-senhora-aparecida.jpg",
-    "createdAt": 1796162400003
 },
 {
     "adTitle": "Mini Padre Cícero Sentado Impresso 3d Enfeite Monitor Prateleira",
@@ -2098,39 +2033,6 @@ window.CATALOGO = {
     ],
     "image": "img/mini-sao-jose.jpg",
     "createdAt": 1796162400012
-},
-{
-    "adTitle": "Mini São Miguel Arcanjo Sentado Impresso 3d Enfeite Monitor Prateleira",
-    "designer": "",
-    "example": false,
-    "extras": 0,
-    "grams": 8.63,
-    "kind": "exact",
-    "laborMin": 5,
-    "margin": "",
-    "minutes": 57.2,
-    "pack": 1,
-    "pieces": 1,
-    "source": "https://makerworld.com/pt/models/3317566",
-    "id": "mini-sao-miguel",
-    "catalogId": "minis",
-    "name": "Mini São Miguel Arcanjo sentado (monitor ou prateleira)",
-    "description": "Mini São Miguel Arcanjo sentadinho, feito para ficar na borda do monitor, da prateleira ou do nicho. São Miguel Arcanjo com espada e escudo, o anjo protetor. Para proteger o cantinho de trabalho e a casa.\n\nDETALHES\n- Material: PLA, plástico biodegradável\n- Tamanho: cerca de 4 cm de altura\n- Cores: como nas fotos (cores reais do filamento, sem pintura)\n- Peça única, sem montagem\n\nPRAZO\nProdução em até 3 dias úteis, mais o prazo de entrega.\n\nIMPORTANTE\nPeça feita sob encomenda em impressão 3D, pode ter pequenas marcas naturais das camadas. Contém peça pequena, não indicado para menores de 3 anos.",
-    "material": "PLA",
-    "colors": [],
-    "colorText": "colorido, como nas fotos",
-    "dims": [
-        16.7,
-        17.1,
-        37
-    ],
-    "gallery": [
-        "img/mini-sao-miguel-g1.jpg",
-        "img/mini-sao-miguel-g2.jpg",
-        "img/mini-sao-miguel-g3.jpg"
-    ],
-    "image": "img/mini-sao-miguel.jpg",
-    "createdAt": 1796162400013
 }
 ]
 };
